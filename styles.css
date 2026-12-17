@@ -1,0 +1,228 @@
+/* Dark chess-board theme */
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #15110d;
+    /*page background */
+    --card: #241c15;
+    /*feature and price cards */
+    --wood-dark: #4a3322;
+    /*header, footer, borders */
+    --text: #efe3cc;
+    /*main text */
+    --text-light: #f4f1ea;
+    /*text on wood */
+    --accent: #b3b342;
+    /*buttons */
+    --accent-dark: #908820;
+    /*button hover */
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.site-header {
+    display: flex;
+    justify-content: center;
+    background-color: var(--wood-dark);
+    color: var(--text-light);
+    text-align: center;
+    border-bottom: 2px solid white;
+    padding: 2px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.logo {
+    width: 120px;
+    height: auto;
+}
+
+.logo-text {
+    text-align: center;
+    margin: 2px;
+}
+
+.nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding: 5px;
+    margin: 0;
+    justify-content: center;
+    gap: 5px;
+}
+
+.nav ul a:hover {
+    background-color: #5c3f29;
+}
+
+.nav ul a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 10px;
+    transition: 1s;
+    white-space: nowrap;
+}
+
+.main {
+    background-color: var(--bg);
+    color: var(--text);
+    flex: 1;
+}
+
+.main h2 {
+    text-align: center;
+}
+
+.main p {
+    font-size: 20px;
+}
+
+.hero {
+    text-align: center;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    padding: 20px 20px;
+    background-color: #ff0000;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.btn:hover {
+    background-color: #f05050;
+}
+
+.price-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--accent);
+    font-weight: bold;
+    text-align: center;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+.price-btn:hover {
+    background-color: #cdcd43;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.feature {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    transition: 0.5s;
+    border: 2px solid var(--wood-dark);
+    border-radius: 20px;
+    padding: 20px;
+    background-color: var(--card);
+}
+
+.feature-text {
+    text-align: left;
+    flex: 1;
+}
+
+.languages,
+.puzzle1,
+.coach,
+.playstyles {
+    width: 300px;
+    height: auto;
+
+}
+
+.prices {
+   padding: 10px 10px;
+}
+
+.price-list {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.price {
+    flex: 1;
+    transition: 0.5s;
+    text-align: center;
+    border: 2px solid var(--wood-dark);
+    border-radius: 20px;
+    padding: 30px;
+    background-color: var(--card);
+}
+
+.reviews {
+    padding: 10px 10px;
+}
+
+.review-list {
+    display: flex;
+    scrollbar-color: var(--text-light) black;
+    scrollbar-width: auto;
+    scroll-behavior: smooth;
+    overflow-x: auto;
+    gap: 5px;
+}
+
+.review {
+    transition: 0.5s;
+    flex: 0 0 300px;
+    border: 2px solid var(--wood-dark);
+    border-radius: 20px;
+    padding: 30px;
+    background-color: var(--card);
+}
+
+.feature:hover,
+.price:hover,
+.review:hover {
+    background-color: #5c3f29;
+}
+
+.person {
+    text-align: right;
+}
+
+.site-footer {
+    border: 2px solid var(--wood-dark);
+    border-radius: 20px;
+    padding: 10px;
+    background-color: var(--card);
+}
+
+@media screen and (max-width: 600px) {
+    .feature {
+        flex-direction: column;
+    }
+    .languages, .puzzle1, .coach, .playstyles{
+        max-width: 100%;
+    }
+}

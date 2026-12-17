@@ -18,6 +18,8 @@ html {
     /*buttons */
     --accent-dark: #908820;
     /*button hover */
+    --speed: 0.3s;
+    /*transition speed*/
 }
 
 body {
@@ -38,7 +40,6 @@ body {
     text-align: center;
     border-bottom: 2px solid white;
     padding: 2px;
-    flex-direction: row;
     align-items: center;
 }
 
@@ -54,7 +55,6 @@ body {
 
 .nav ul {
     display: flex;
-    flex-direction: row;
     list-style: none;
     padding: 5px;
     margin: 0;
@@ -72,13 +72,11 @@ body {
     font-weight: bold;
     padding: 8px;
     border-radius: 10px;
-    transition: 1s;
+    transition: var(--speed);
     white-space: nowrap;
 }
 
 .main {
-    background-color: var(--bg);
-    color: var(--text);
     flex: 1;
 }
 
@@ -104,7 +102,7 @@ body {
     color: white;
     text-decoration: none;
     border-radius: 10px;
-    transition: 1s;
+    transition: var(--speed);
 }
 
 .btn:hover {
@@ -120,7 +118,7 @@ body {
     color: black;
     text-decoration: none;
     border-radius: 10px;
-    transition: 1s;
+    transition: var(--speed);
 }
 
 .price-btn:hover {
@@ -136,9 +134,8 @@ body {
 
 .feature {
     display: flex;
-    flex: 1;
     flex-direction: row;
-    transition: 0.5s;
+    transition: var(--speed);
     border: 2px solid var(--wood-dark);
     border-radius: 20px;
     padding: 20px;
@@ -165,13 +162,12 @@ body {
 
 .price-list {
     display: flex;
-    flex-direction: row;
     gap: 5px;
 }
 
 .price {
     flex: 1;
-    transition: 0.5s;
+    transition: var(--speed);
     text-align: center;
     border: 2px solid var(--wood-dark);
     border-radius: 20px;
@@ -186,14 +182,12 @@ body {
 .review-list {
     display: flex;
     scrollbar-color: var(--text-light) black;
-    scrollbar-width: auto;
-    scroll-behavior: smooth;
     overflow-x: auto;
     gap: 5px;
 }
 
 .review {
-    transition: 0.5s;
+    transition: var(--speed);
     flex: 0 0 300px;
     border: 2px solid var(--wood-dark);
     border-radius: 20px;
